@@ -19,7 +19,7 @@ exports.login = async (req, res, next) => {
 
     // Verificar contraseña
     console.log("➡️ Contraseña enviada:", contrasena);
-console.log("➡️ Contraseña almacenada:", user.contrasena);
+    console.log("➡️ Contraseña almacenada:", user.contrasena);
     const match = await bcrypt.compare(contrasena, user.contrasena);
     console.log("¿Contraseña coincide?:", match);
 

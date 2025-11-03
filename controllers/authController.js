@@ -45,6 +45,7 @@ exports.login = async (req, res, next) => {
     sameSite: "lax",
     maxAge: 2 * 60 * 60 * 1000 // 2 horas
     });
+    res.json({ ok: true, message: 'Login exitoso' });
 
     console.log("✅ Login exitoso para:", user.correo);
 
